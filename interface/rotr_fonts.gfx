@@ -1,0 +1,50 @@
+bitmapfonts = {
+    bitmapfont = {
+        name = "tahoma_60"
+        fontfiles = {
+            "gfx/fonts/vagatonia"
+        }
+        color = 0xffebebeb
+
+    }
+    bitmapfont = {
+        name = "horse_multiplied"
+        fontfiles = {
+            "gfx/fonts/horsemultiplied"
+        }
+        color = 0xffffffff
+
+    }
+    bitmapfont = {
+        name = "sweynheim"
+        fontfiles = {
+            "gfx/fonts/sweynheim"
+        }
+        color = 0xffffffff
+
+    }
+    bitmapfont = {
+        name = "cokerfill"
+        fontfiles = {
+            "gfx/fonts/cokerfill"
+        }
+        color = 0xffffffff
+
+    }
+    bitmapfont = {
+        name = "minimal"
+        fontfiles = {
+            "gfx/fonts/minimal"
+        }
+        color = 0xffffffff
+
+    }
+    bitmapfont = {
+        name = "braysilk"
+        fontfiles = {
+            "gfx/fonts/braysilk"
+        }
+        color = 0xffffffff
+
+    }
+}
