@@ -1,6 +1,7 @@
 state={
 	id=59
 	name="STATE_59"
+	owner = GER
 	resources={
 		oil=2
 	}
