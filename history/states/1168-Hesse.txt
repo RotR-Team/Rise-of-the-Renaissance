@@ -1,0 +1,16 @@
+state={
+	id=1168
+	name="STATE_1168"
+	state_category = small_city
+	history = {
+		owner = HES
+		add_core_of = HES
+		victory_points = { 564 3 }
+	}
+	provinces={
+		564 9524 
+	}
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}
