@@ -7,5 +7,5 @@ state = {
         owner = MEG
         add_core_of = MEG
     }
-    provinces = {  7216 10097 10127  12099 13502 }
+    provinces = {  7216 10097 10127 12099 13502 }
 }
