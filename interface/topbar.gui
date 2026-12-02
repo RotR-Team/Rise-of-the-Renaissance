@@ -1012,9 +1012,9 @@ guiTypes = {
 					}
 
 					buttonType = {
-						name = "trade_button"
+						name = "resources_button"
 						position = { x= 61 y = 0 }
-						quadTextureSprite ="GFX_topbar_trade_button"
+						quadTextureSprite ="GFX_resources_menu_button"
 						Orientation = "UPPER_LEFT"
 						shortcut = "r"
 						clicksound = click_close
@@ -1138,48 +1138,6 @@ guiTypes = {
 		#		format = center
 		#	}
 		#}
-	}
-	containerWindowType = {
-		name = "economics_area"
-		position = { x = 1060 y = 0}
-		clipping = no
-		size = { width = 75 height = 26 }
-		Orientation = UPPER_LEFT
-
-		buttonType = {
-			name = "economics_area_button"
-			position = { x = 0 y = 4 }
-			quadTextureSprite ="GFX_economics_area_button"
-			Orientation = "UPPER_LEFT"
-			pdx_tooltip = ECONOMICS_BUTTON_TOOLTIP
-			clicksound = click_default
-			oversound = ui_menu_over
-			scale = 0.75
-		}
-	}
-	containerWindowType = {
-		name = "economics_area_buttons"
-		position = { x = 1060 y = 38 }
-		clipping = no
-		size = { width = 260 height = 88}
-		Orientation = UPPER_LEFT
-
-		background = {
-			name = "economics_bg"
-			spriteType = "GFX_economics_area_bg"
-		}
-		buttonType = {
-			name = "economics_close_button"
-			spriteType = "GFX_economics_close_button"
-			position = { x = 0 y = 0 }
-			Orientation = "UPPER_LEFT"
-		}
-		buttonType = {
-			name = "resources_button"
-			spriteType = "GFX_resources_menu_button"
-			position = { x = 2 y = 22 }
-			Orientation = "UPPER_LEFT"
-		}
 	}
 	containerWindowType = {
 		name = "resources_area"

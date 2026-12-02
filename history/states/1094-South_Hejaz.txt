@@ -4,8 +4,8 @@ state = {
     manpower = 100000
     state_category = rural
     history = {
-        owner = MEG
-        add_core_of = MEG
+        owner = MED
+        add_core_of = MED
     }
     provinces = {  2033  12883   }
 }

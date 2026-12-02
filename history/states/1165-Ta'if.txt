@@ -1,0 +1,15 @@
+state = {
+    id = 1165
+    name = STATE_1165
+    manpower = 182021
+    state_category = rural
+    history = {
+        owner = MED
+        buildings = {
+            infrastructure = 2
+        }
+        add_core_of = MED
+    }
+    provinces = { 13495 13493 13497 1923 }
+    local_supplies = 0.0
+}

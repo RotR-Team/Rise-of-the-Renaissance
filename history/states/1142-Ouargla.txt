@@ -5,11 +5,7 @@ state = {
 	state_category = rural
 
 	history = {
-		owner = OUA
-		add_core_of = OUA
-		buildings = {
-			infrastructure = 2
-		}
+		owner = AAA
 	}
 
 	provinces = {

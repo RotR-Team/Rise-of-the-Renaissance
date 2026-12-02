@@ -2,10 +2,17 @@ bitmapfonts = {
     bitmapfont = {
         name = "tahoma_60"
         fontfiles = {
-            "gfx/fonts/vagatonia"
+            "gfx/fonts/murca"
         }
         color = 0xffebebeb
 
+    }
+    bitmapfont = {
+        name = "sweynheim"
+        fontfiles = {
+            "gfx/fonts/sweynheim"
+        }
+        color = 0xffffffff
     }
     bitmapfont = {
         name = "horse_multiplied"
@@ -16,9 +23,9 @@ bitmapfonts = {
 
     }
     bitmapfont = {
-        name = "sweynheim"
+        name = "vagatonia"
         fontfiles = {
-            "gfx/fonts/sweynheim"
+            "gfx/fonts/vagatonia"
         }
         color = 0xffffffff
 

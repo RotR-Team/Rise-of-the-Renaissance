@@ -3258,7 +3258,7 @@
  COR_DEF: "Corsica"
  COR_ADJ: "Corsican"
 
- KUR: "Hekarí"
+ KUR: "Hekari"
  KUR_ADJ: "Hakkari"
  KUR_DEF: "Hekarí"
 
@@ -5889,7 +5889,7 @@
  AAA_ADJ: "Uncontacted Tribes"
  AAA_DEF: "Uncontacted Tribes"
 
- ARA: "Aragón"
+ ARA: "Aragon"
  ARA_DEF: "Kingdom of Aragón"
  ARA_ADJ: "Aragónese"
  ARA_neutrality_party: "House Of Trastámara"
@@ -5957,7 +5957,7 @@
  LOR_DEF: "Grand Duchy of Lorraine"
  LOR_ADJ: "Lorrain"
 
- FCR: "Franche Comté"
+ FCR: "Franche Comte"
  FCR_DEF: "County of Franche Comté"
  FCR_ADJ: "French"
 
@@ -5981,7 +5981,7 @@
  PRO_DEF: "Prince-Electorate of Provence"
  PRO_ADJ: "French"
 
- ORL: "Órleans"
+ ORL: "Orleans"
  ORL_DEF: "Duchy of Órleans"
  ORL_ADJ: "French"
 
@@ -6006,7 +6006,7 @@
 
  ASU: "Asturias"
 
- SUS: "Sūs"
+ SUS: "Sus"
 
  TLC: "Tlemcen"
 
@@ -6028,7 +6028,7 @@
 
  QOY: "Qara Qoyunlu"
 
- HEW: "Hewlêr"
+ HEW: "Hewler"
 
  BIT: "Bitlis"
 
@@ -6066,3 +6066,9 @@
 
  TIM: "Timurid Empire"
  TIM_DEF: "The Timurid Empire"
+
+ MED: "Hijaz"
+ SHA: "Jabal Shammar"
+ BAK: "Bakhtiar"
+ MUS: "Musha'sha"
+ DUL: "Dulkadirids"

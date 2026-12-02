@@ -10,19 +10,16 @@ state = {
     history = {
         owner = QOY
         add_core_of = QOY
-        victory_points = { 2089 5 }
         victory_points = { 8001 3 }
         victory_points = { 12726 1 }
         buildings = {
             infrastructure = 2
             arms_factory = 1
             industrial_complex = 1
-            2089 = {
-                naval_base = 1
-            }
+            
         }
     }
-    provinces = { 78 2004 2089 7977 8001 12726 }
+    provinces = { 78 2004  7977 8001 12726 }
     buildings_max_level_factor = 1.000
     local_supplies = 0.000
 }

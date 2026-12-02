@@ -7,8 +7,9 @@ state = {
     }
     state_category = town
     history = {
-        
+        owner = AGQ
+	add_core_of = AGQ
     }
-    provinces = { 806 3889 6813  9893 9912 11746 6956 886 3921 3890 }
+    provinces = {  3889 6813  9893 9912     3890 }
     local_supplies = 0.0
 }

@@ -1,38 +1,11 @@
 scripted_gui = {
-    economic_buttons_display = {
+    resources_menu_display = {
         context_type = player_context
-        parent_window_token = top_bar
-        window_name = "economics_area"
+        parent_window_token = after_faction_button
+        window_name =  "after_intel_agency_button"
 
         effects = {
-            economics_area_button_click = {
-                if = {
-                    limit = {
-                        has_country_flag = economics_buttons_open
-                    }
-                    clr_country_flag = economics_buttons_open
-                }
-                else = {
-                    set_country_flag = economics_buttons_open
-                }
-            }
-        }
-    }
-    economics_menus_display = {
-        context_type = player_context
-        parent_window_token = top_bar
-        window_name = "economics_area_buttons"
-
-        visible = {
-            has_country_flag = economics_buttons_open
-        }
-
-        effects = {
-            economics_close_button_click = {
-                clr_country_flag = economics_buttons_open
-            }
             resources_button_click = {
-                clr_country_flag = economics_buttons_open
                 set_country_flag = resources_area_open
             }
         }
