@@ -1418,3 +1418,8 @@ JAP = {
 	color = rgb { 0 127 14 }
 	color_ui = rgb { 0 127 14 }
 }
+
+LUN = {
+	color = rgb { 193 0 110 }
+	color_ui = rgb { 193 0 110 }
+}
