@@ -492,6 +492,7 @@ MON = "countries/MON - Northern Yuan.txt"
 TIM = "countries/TIM - Timurid Empire.txt"
 AIU = "countries/AIU - Ainu.txt"
 LUN = "countries/LUN - Lüneburg.txt"
+MCH = "countries/MUN - Munich.txt"
 
 CST = "countries/WestEurope.txt"
 MIL = "countries/WestEurope.txt"

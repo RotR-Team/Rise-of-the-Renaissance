@@ -6075,3 +6075,6 @@
 
  LUN: "Luneburg"
  LUN_DEF: "Principality of Luneburg"
+
+ MCH: "Bavaria-Munich"
+ MCH_DEF: "Duchy of Bavaria-Munich"
