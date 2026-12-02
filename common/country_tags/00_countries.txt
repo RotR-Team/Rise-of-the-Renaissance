@@ -490,6 +490,7 @@ NOV = "countries/NOV - Novgorod.txt"
 GEN = "countries/GEN - Genoa.txt"
 MON = "countries/MON - Northern Yuan.txt"
 TIM = "countries/TIM - Timurid Empire.txt"
+AIU = "countries/AIU - Ainu.txt"
 
 CST = "countries/WestEurope.txt"
 MIL = "countries/WestEurope.txt"

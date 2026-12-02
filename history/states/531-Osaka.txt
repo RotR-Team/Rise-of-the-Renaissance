@@ -22,7 +22,7 @@ state = {
             }
         }
         victory_points = { 7072 40 }
-        victory_points = { 11960 20 }
+        victory_points = { 11960 60 }
         victory_points = { 1136 1 }
     }
     provinces = { 1051 1067 1133 1136 4054 4142 7072 7113 9985 11960 12031 }

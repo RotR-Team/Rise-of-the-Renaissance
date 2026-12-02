@@ -1408,3 +1408,13 @@ TIM = {
 	color = rgb { 155 35 31 }
 	color_ui = rgb { 155 35 31 }
 }
+
+AIU = {
+	color = rgb { 255 185 35 }
+	color_ui = rgb { 255 185 35 }
+}
+
+JAP = {
+	color = rgb { 0 127 14 }
+	color_ui = rgb { 0 127 14 }
+}
