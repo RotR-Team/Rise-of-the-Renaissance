@@ -1,7 +1,7 @@
 spriteTypes = {
 	spriteType = {
 		name = GFX_rotr_portrait_JAP_ashikaga_yoshimasa
-		texturefile = "gfx/leaders/JAP/JAP_ashikaga.dds"
+		texturefile = "gfx/leaders/JAP/JAP_ashikaga_yoshimasa.dds"
 	}
 	spriteType = {
 		name = GFX_rotr_portrait_MON_taisun_khan
