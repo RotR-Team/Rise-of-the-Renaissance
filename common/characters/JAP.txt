@@ -1,0 +1,14 @@
+characters = {
+	JAP_ashikaga_yoshimasa = {
+		name = JAP_ashikaga_yoshimasa
+		portraits = {
+			civilian = {
+				large = GFX_rotr_portrait_JAP_ashikaga_yoshimasa
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = 1490.1.27
+		}
+	}
+}
