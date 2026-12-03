@@ -1,5 +1,5 @@
 capital = 531
-
+recruit_character = JAP_ashikaga_yoshimitsu
 set_politics = {
     ruling_party = neutrality
     elections_allowed = no
