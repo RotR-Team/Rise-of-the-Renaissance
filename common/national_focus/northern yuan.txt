@@ -12,12 +12,30 @@ focus_tree = {
     focus = {
         id = victory_at_tumu
 		icon = GFX_victory_at_tumu
-		x = 0
+		x = 18
 		y = 0
 		cost = 5
 		completion_reward = {
 			add_political_power = 50
 		}
     }
+	focus = {
+		id = offer_emperor_zhengtong
+		icon = GFX_offer_emperor_zhengtong
+		relative_position_id = victory_at_tumu
+		prerequisite = { focus = victory_at_tumu }
+		cost = 5
+		x = 0
+		y = 2
+		cost = 5
+		completion_reward = {
+			MNG = {
+				country_event = {
+					id = the_mongols_offer_a_deal.1
+					days = 1
+				}
+			}
+		}
+	}
 
 }

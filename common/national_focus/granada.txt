@@ -21,7 +21,7 @@ focus_tree = {
 	}
 	focus = {
 		id = destroy_the_pretender
-		icon_ = GFX_destroy_the_pretender
+		icon = GFX_destroy_the_pretender
 		relative_position_id = the_2_sultans
 		prerequisite = { focus = the_2_sultans }
 		cost = 5

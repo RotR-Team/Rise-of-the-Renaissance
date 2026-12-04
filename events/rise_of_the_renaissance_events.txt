@@ -53,7 +53,7 @@ country_event = {
     }
 
     option = {
-        name = Perfect
+        name = talks_with_muhammad_x.1.a
         
     }
 }
@@ -76,6 +76,29 @@ country_event = {
         118 = {
             set_demilitarized_zone = yes
         }
+        
+    }
+}
+
+add_namespace = the_mongols_demand_ransom
+
+country_event = {
+    id = the_mongols_demand_ransom.1
+    title = the_mongols_demand_ransom.t
+    desc = the_mongols_demand_ransom.d
+    picture = GFX_report_event_generic
+    is_triggered_only = no
+    fire_only_once = yes
+    trigger = {
+        has_completed_focus = offer_emperor_zhengtong
+    }
+
+    option = {
+        name = the_mongols_demand_ransom.1.a
+        
+    }
+    option = {
+        name = the_mongols_demand_ransom.1.b
         
     }
 }
