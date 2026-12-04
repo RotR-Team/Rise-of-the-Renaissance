@@ -92,6 +92,9 @@ country_event = {
     trigger = {
         has_completed_focus = offer_emperor_zhengtong
     }
+    mean_time_to_happen = {
+        days = 1
+    }
 
     option = {
         name = the_mongols_demand_ransom.1.a
