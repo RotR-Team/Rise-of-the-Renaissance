@@ -1,0 +1,23 @@
+focus_tree = {
+ id = ming_focus
+
+    country = {
+        factor = 0
+        modifier = {
+            add = 10
+            tag = MNG
+        }
+    }
+
+    focus = {
+        id = aftermath_of_the_tumu_crisis
+		icon = GFX_aftermath_of_the_tumu_crisis
+		x = 0
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+    }
+
+}
