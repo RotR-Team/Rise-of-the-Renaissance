@@ -50,6 +50,12 @@ bookmarks = {
             ideology = neutrality
             version = base_game
         }
+        MON = {
+            minor = yes
+            history = rise_of_the_renaissance_1_MON_history
+            ideology = neutrality
+            version = base_game
+        }
         EMG = {
            minor = yes
            history = rise_of_the_renaissance_1_EMG_history
