@@ -94,8 +94,4 @@ country_event = {
         name = the_mongols_demand_ransom.1.a
         
     }
-    option = {
-        name = the_mongols_demand_ransom.1.b
-        
-    }
 }
