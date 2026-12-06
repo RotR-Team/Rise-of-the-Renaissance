@@ -1,23 +1,15 @@
 state = {
     id = 272
     name = STATE_272
-    manpower = 1638000
+    manpower = 238000
     resources = {
         steel = 3
     }
     state_category = pastoral
     history = {
-        owner = FRA
-        add_core_of = SEN
-        victory_points = { 4948 5 }
-        buildings = {
-            infrastructure = 2
-            air_base = 4
-            4948 = {
-                naval_base = 3
-            }
-        }
+        owner = JOL
+	add_core_of = JOL
     }
-    provinces = { 2100 4948 7972 8015 12710 12834 }
+    provinces = {  4948  13511 13512 13515 13517 13513    }
     local_supplies = 1.0
 }

@@ -4,12 +4,7 @@ state = {
     manpower = 1040121
     state_category = pastoral
     history = {
-        owner = ENG
-        add_core_of = SUD
-        victory_points = { 2096 1 }
-        buildings = {
-            infrastructure = 2
-        }
+        owner = AAA
     }
     provinces = { 2096 10859 10877 12800 }
     buildings_max_level_factor = 1.000

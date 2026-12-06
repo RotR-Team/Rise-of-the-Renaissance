@@ -1,0 +1,16 @@
+state = {
+    id = 1171
+    name = STATE_1171
+    manpower = 102212
+    state_category = rural
+    history = {
+        owner = TID
+	add_core_of = TID
+	buildings = {
+		infrastructure = 2
+		industrial_complex = 1
+	}
+    }
+    provinces = { 13506 13507 13505 }
+    local_supplies = 0.0
+}

@@ -7,16 +7,7 @@ state = {
         rubber = 2.000
     }
     history = {
-        owner = ENG
-        add_core_of = NGA
-        buildings = {
-            infrastructure = 2
-            arms_factory = 0
-            industrial_complex = 1
-            2050 = {
-                naval_base = 3
-            }
-        }
+        owner = AAA
         victory_points = { 2050 5 }
     }
     provinces = { 2050 4952 12731 12817 12900 }

@@ -3,6 +3,7 @@ state = {
     name = STATE_663
     manpower = 8808
     state_category = wasteland
+    impassable = yes
     history = {
         owner = AAA
     }
