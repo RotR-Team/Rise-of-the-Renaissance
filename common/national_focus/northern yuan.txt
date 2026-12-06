@@ -12,7 +12,7 @@ focus_tree = {
     focus = {
         id = victory_at_tumu
 		icon = GFX_victory_at_tumu
-		x = 18
+		x = 0
 		y = 0
 		cost = 5
 		completion_reward = {
@@ -36,6 +36,40 @@ focus_tree = {
 				}
 			}
 		}
+	}
+	focus = {
+		id = a_fragile_unity
+		icon = GFX_a_fragile_unity
+		relative_position_id = offer_emperor_zhengtong
+		prerequisite = { focus = offer_emperor_zhengtong }
+		cost = 5
+		x = 0
+		y = 2
+		completion_reward = {
+			country_event = {
+				id = the_oirat_mongol_conflict.1
+				days = 1
+			}
+		}
+	}
+	focus = {
+		id = loyalty_to_the_great_khan
+		icon = GFX_loyalty_to_the_great_khan
+		relative_position_id = a_fragile_unity
+		prerequisite = { focus = a_fragile_unity }
+		cost = 5
+		x = -4
+		y = 2
+	}
+	focus = {
+		id = continue_the_oirats_domination
+		icon = GFX_continue_the_oirats_domination
+		relative_position_id = a_fragile_unity
+		prerequisite = { focus = a_fragile_unity }
+		mutually_exclusive = { focus = loyalty_to_the_great_khan }
+		cost = 5
+		x = 4
+		y = 2
 	}
 
 }

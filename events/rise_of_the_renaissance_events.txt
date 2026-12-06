@@ -95,3 +95,32 @@ country_event = {
         
     }
 }
+
+add_namespace = the_oirat_mongol_conflict
+
+country_event = {
+    id = the_oirat_mongol_conflict.1
+    title = the_oirat_mongol_conflict.1.t
+    desc = the_oirat_mongol_conflict.1.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = the_oirat_mongol_conflict.1.a
+        ai_chance = {
+            factor = 1
+        }
+        complete_national_focus = loyalty_to_the_great_khan
+        
+    }
+
+    option = {
+        name = the_oirat_mongol_conflict.1.b
+        ai_chance = {
+            factor = 1
+        }
+        complete_national_focus = continue_the_oirats_domination
+        
+    }
+}
