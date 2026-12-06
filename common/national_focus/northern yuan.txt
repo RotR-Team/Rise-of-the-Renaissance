@@ -57,6 +57,7 @@ focus_tree = {
 		icon = GFX_loyalty_to_the_great_khan
 		relative_position_id = a_fragile_unity
 		prerequisite = { focus = a_fragile_unity }
+		mutually_exclusive = { focus = continue_the_oirats_domination }
 		cost = 5
 		x = -4
 		y = 2
