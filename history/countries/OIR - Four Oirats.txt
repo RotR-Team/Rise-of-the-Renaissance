@@ -1,5 +1,5 @@
 capital = 654
-recruit_character = OIR_esen_tashi
+recruit_character = OIR_esen_taishi
 create_faction = "Oirat Alliance"
 add_to_faction = MON
 set_politics = {
