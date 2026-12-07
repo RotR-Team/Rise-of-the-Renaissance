@@ -7,11 +7,7 @@ state = {
         chromium = 90
     }
     history = {
-        owner = ENG
-        buildings = {
-            infrastructure = 1
-        }
-        add_core_of = BOT
+        owner = AAA
         victory_points = { 8214 1 }
     }
     provinces = { 1580 8214 10525 12940 12963 }

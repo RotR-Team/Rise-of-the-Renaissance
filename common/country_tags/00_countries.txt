@@ -450,6 +450,7 @@ MZA = "countries/North Africa/Mzab.txt"
 #GHD = "countries/North Africa/Ghadames.txt"
 DJE = "countries/North Africa/Djerid.txt"
 CYR = "countries/North Africa/Cyrenaica.txt"
+TID = "countries/North Africa/Tidikelt.txt"
 #---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---|NORTH AFRICA|---#
 #
 #
@@ -472,6 +473,9 @@ DUL = "countries/Middle East/Dulkadir.txt"
 #
 #
 #
+#---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---#
+JOL = "countries/West Africa/Jolof.txt"
+#---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---#
 BYZ = "countries/BYZ - Eastern Roman Empire.txt"
 TTO = "countries/TTO - The Teutonic Order.txt"
 MEG = "countries/MEG - Mamluk Egypt.txt"

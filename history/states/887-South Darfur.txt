@@ -4,11 +4,7 @@ state = {
     manpower = 302020
     state_category = wasteland
     history = {
-        owner = ENG
-        add_core_of = SUD
-        buildings = {
-            infrastructure = 1
-        }
+        owner = AAA
     }
     provinces = { 1960 5060 10857 }
     buildings_max_level_factor = 1.000

@@ -6,11 +6,7 @@ state = {
         rubber = 3
     }
     history = {
-        owner = ENG
-        buildings = {
-            infrastructure = 2
-        }
-        add_core_of = UGA
+        owner = AAA
         victory_points = { 12989 1 }
     }
     provinces = { 3854 7088 7133 8223 12929 12989 13177 }
