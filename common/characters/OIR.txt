@@ -3,7 +3,7 @@ characters = {
 		name = OIR_esen_taishi
 		portraits = {
 			civilian = {
-				large = GFX_portrait_rise_of_the_renaissance_OIR_esen_taishi
+				large = GFX_rotr_portrait_OIR_esen_taishi
 				small = GFX_idea_rise_of_the_renaissance_OIR_esen_taishi
 			}
 		}
