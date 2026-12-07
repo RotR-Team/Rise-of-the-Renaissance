@@ -1,0 +1,15 @@
+characters = {
+	OIR_esen_tashi = {
+		name = OIR_esen_tashi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_rise_of_the_renaissance_OIR_esen_tashi
+				small = GFX_idea_rise_of_the_renaissance_OIR_esen_tashi
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = 1455.1.19
+		}
+	}
+}

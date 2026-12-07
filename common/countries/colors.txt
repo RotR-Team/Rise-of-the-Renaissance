@@ -1428,3 +1428,10 @@ MCH = {
 	color = rgb { 0 255 255 }
 	color_ui = rgb { 0 255 255 }
 }
+
+OIR = {
+	color = rgb { 124 93 0 }
+	color_ui = { 124 93 0 }
+		
+}
+
