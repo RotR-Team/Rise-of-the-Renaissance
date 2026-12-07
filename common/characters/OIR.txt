@@ -1,5 +1,5 @@
 characters = {
-	OIR_esen_tashi = {
+	OIR_esen_taishi = {
 		name = OIR_esen_taishi
 		portraits = {
 			civilian = {
