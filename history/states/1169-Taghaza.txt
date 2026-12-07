@@ -10,6 +10,6 @@ state = {
         }
         add_core_of = MOR
     }
-    provinces = { 13502 }
+    provinces = { 13501 13502 }
     local_supplies = 0.0
 }
