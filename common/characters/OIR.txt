@@ -3,8 +3,8 @@ characters = {
 		name = OIR_esen_tashi
 		portraits = {
 			civilian = {
-				large = GFX_portrait_rise_of_the_renaissance_OIR_esen_tashi
-				small = GFX_idea_rise_of_the_renaissance_OIR_esen_tashi
+				large = GFX_portrait_rise_of_the_renaissance_OIR_esen_taishi
+				small = GFX_idea_rise_of_the_renaissance_OIR_esen_taishi
 			}
 		}
 		country_leader = {
