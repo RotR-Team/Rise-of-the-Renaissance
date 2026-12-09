@@ -1,4 +1,4 @@
-characters = {
+	characters = {
 
 	sco_character_1 = {
 		name = sco_character_1
@@ -150,5 +150,6 @@ characters = {
 			ideology = centrism
 			expire = "1965.1.1"
 			id = -1
+		}
 	}
 }
