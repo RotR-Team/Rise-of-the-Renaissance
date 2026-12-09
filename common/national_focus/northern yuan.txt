@@ -12,8 +12,8 @@ focus_tree = {
     focus = {
         id = victory_at_tumu
 		icon = GFX_victory_at_tumu
-		x = 0
-		y = 0
+		x = 13
+		y = -2
 		cost = 5
 		completion_reward = {
 			add_political_power = 50
@@ -60,6 +60,50 @@ focus_tree = {
 		mutually_exclusive = { focus = continue_the_oirats_domination }
 		cost = 5
 		x = -4
+		y = 2
+	}
+	focus = {
+		id = ask_the_ming_for_help
+		icon = GFX_ask_the_ming_for_help
+		relative_position_id = obtain_eastern_mongol_cheftains_backing
+		prerequisite = { focus = seek_the_support_of_the_three_guards }
+		prerequisite = { focus = obtain_eastern_mongol_cheftains_backing }
+		prerequisite = { focus = sway_alag_chingsang }
+		cost = 10
+		x = 0
+		y = 2
+	}
+	focus = {
+		id = sway_alag_chingsang
+		icon = GFX_sway_alag_chingsang
+		relative_position_id = loyalty_to_the_great_khan
+		prerequisite = { focus = loyalty_to_the_great_khan }
+		cost = 5
+		x = 2
+		y = 2
+		completion_reward = {
+			country_event = {
+				id = alag_chingsang_swears_loyalty_to_taisun_khan.1
+				days = 1
+			}
+		}
+	}
+	focus = {
+		id = seek_the_support_of_the_three_guards
+		icon = GFX_seek_the_support_of_the_three_guards
+		relative_position_id = loyalty_to_the_great_khan
+		prerequisite = { focus = loyalty_to_the_great_khan }
+		cost = 5
+		x = -2
+		y = 2
+	}
+	focus = {
+		id = obtain_eastern_mongol_cheftains_backing
+		icon = GFX_obtain_eastern_mongol_cheftains_backing
+		relative_position_id = loyalty_to_the_great_khan
+		prerequisite = { focus = loyalty_to_the_great_khan }
+		cost = 5
+		x = 0
 		y = 2
 	}
 	focus = {

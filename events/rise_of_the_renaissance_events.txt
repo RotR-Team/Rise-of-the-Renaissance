@@ -124,3 +124,18 @@ country_event = {
         
     }
 }
+
+add_namespace = alag_chingsang_swears_loyalty_to_taisun_khan
+country_event = {
+    id = alag_chingsang_swears_loyalty_to_taisun_khan.1
+    title = alag_chingsang_swears_loyalty_to_taisun_khan.1.t
+    desc = alag_chingsang_swears_loyalty_to_taisun_khan.1.d
+    picture = GFX_report_event_generic
+    is_triggered_only = yes
+    fire_only_once = yes
+
+    option = {
+        name = alag_chingsang_swears_loyalty_to_taisun_khan.1.a
+        
+    }
+}
