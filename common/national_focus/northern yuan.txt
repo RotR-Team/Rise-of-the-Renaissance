@@ -11,7 +11,7 @@ focus_tree = {
 
     focus = {
         id = victory_at_tumu
-		icon = GFX_victory_at_tumu
+		icon = GFX_rotr_goal_MON_victory_at_tumu
 		x = 20
 		y = -2
 		cost = 5
