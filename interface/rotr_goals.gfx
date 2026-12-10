@@ -23,4 +23,9 @@ spriteTypes = {
 		name = GFX_rotr_goal_EMG_secure_castillian_support
 		texturefile = "gfx/interface/goals/emg/rotr_goal_EMG_secure_castillian_support.dds"
 	}
+	#MON
+	spriteType = {
+		name = GFX_rotr_goal_MON_victory_at_tumu
+		texturefile = "gfx/interface/goals/mon/rotr_goal_MON_victory_at_tumu.dds"
+	}
 }
