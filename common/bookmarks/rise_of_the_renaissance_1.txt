@@ -55,6 +55,9 @@ bookmarks = {
             history = rise_of_the_renaissance_1_MON_history
             ideology = neutrality
             version = base_game
+            focuses = {
+                victory_at_tumu
+            }
         }
         EMG = {
            minor = yes
