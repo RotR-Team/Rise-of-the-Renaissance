@@ -21,7 +21,7 @@ focus_tree = {
     }
 	focus = {
 		id = offer_emperor_zhengtong
-		icon = GFX_offer_emperor_zhengtong
+		icon = GFX_rotr_goal_MON_offer_emperor_zhengtong
 		relative_position_id = victory_at_tumu
 		prerequisite = { focus = victory_at_tumu }
 		cost = 5
