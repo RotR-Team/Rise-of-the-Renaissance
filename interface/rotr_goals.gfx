@@ -30,6 +30,6 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = GFX_rotr_goal_MON_offer_emperor_zhengtong
-		texturefile = "gfx/interface/goals/mon/rotr_goal_MON_offer_emperor_zhengtong"
+		texturefile = "gfx/interface/goals/mon/rotr_goal_MON_offer_emperor_zhengtong.dds"
 	}
 }
