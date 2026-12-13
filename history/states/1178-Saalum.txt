@@ -10,6 +10,6 @@ state = {
 		infrastructure = 2
 	}
     }
-    provinces = { 2012 2100  13542}
+    provinces = { 2100  13542 13559 13558}
     local_supplies = 0.0
 }

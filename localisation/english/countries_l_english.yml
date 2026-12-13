@@ -2640,21 +2640,11 @@
  VOL: "Upper Volta"
  VOL_DEF: "Upper Volta"
  VOL_ADJ: "Upper Voltan"
- MLI_fascism: "Resurgent Mali Empire"
- MLI_fascism_DEF: "the Resurgent Mali Empire"
- MLI_democratic: "Republic of Mali"
- MLI_democratic_DEF: "the Republic of Mali"
- MLI_neutrality: "Mali"
- MLI_neutrality_DEF: "Mali"
- MLI_communism: "Malian Socialist Worker State"
- MLI_communism_DEF: "the Malian Socialist Worker State"
- MLI_fascism_ADJ: "Malian"
- MLI_democratic_ADJ: "Malian"
- MLI_neutrality_ADJ: "Malian"
- MLI_communism_ADJ: "Malian"
+ 
  MLI: "Mali"
  MLI_DEF: "Mali"
  MLI_ADJ: "Malian"
+
  SIE_fascism: "Siena"
  SIE_fascism_DEF: "Siena"
  SIE_democratic: "Siena"
@@ -6085,3 +6075,7 @@
  TID: "Tidikelt"
 
  JOL: "Jolof"
+
+ AOU: "Aoukar"
+
+ SNF: "Senoufo"

@@ -1,0 +1,15 @@
+state = {
+    id = 1182
+    name = STATE_1182
+    manpower = 278935
+    state_category = rural
+    history = {
+        owner = AOU
+	add_core_of = AOU
+	buildings = {
+		infrastructure = 2
+	}
+    }
+    provinces = { 13547 13568 13575 13569}
+    local_supplies = 0.0
+}
