@@ -1440,3 +1440,8 @@ VIJ = {
 	color_ui = { 255 106 0 }
 	
 }
+
+BAH = {
+	color = rgb { 255 112 209 }
+	color_ui = rgb { 255 112 209 }
+}
