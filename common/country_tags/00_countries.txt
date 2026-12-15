@@ -517,6 +517,7 @@ MON = "countries/East Asia/Northern Yuan.txt"
 AIU = "countries/East Asia/Ainu.txt"
 OIR = "countries/East Asia/Four Oirats.txt"
 JAP = "countries/East Asia/Japan.txt"
+VIJ = "countries/East Asia/Vijayanagara.txt"
 #---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---|EAST ASIA|---#
 #
 #

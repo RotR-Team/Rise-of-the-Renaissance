@@ -8,8 +8,8 @@ state = {
         steel = 12
     }
     history = {
-        owner = RAJ
-        add_core_of = MYS
+        owner = VIJ
+        add_core_of = VIJ
         victory_points = { 8011 10 }
         victory_points = { 4315 10 }
         victory_points = { 7244 1 }
