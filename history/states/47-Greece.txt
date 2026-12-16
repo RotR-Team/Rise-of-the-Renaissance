@@ -20,6 +20,6 @@ state = {
         }
         add_core_of = OTO
     }
-    provinces = { 863 976 3864 3973 6930 7127 }
+    provinces = { 863 976 3864 3973 6930 }
     local_supplies = 0.0
 }
