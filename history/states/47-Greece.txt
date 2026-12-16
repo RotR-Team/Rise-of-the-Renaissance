@@ -17,9 +17,12 @@ state = {
             industrial_complex = 3
             dockyard = 1
             air_base = 4
+            7127 = {
+                naval_base = 1
+            }
         }
         add_core_of = OTO
     }
-    provinces = { 863 976 3864 3973 6930 }
+    provinces = { 863 976 3864 3973 6930 7127 }
     local_supplies = 0.0
 }
