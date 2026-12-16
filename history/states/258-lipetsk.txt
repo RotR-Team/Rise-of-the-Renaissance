@@ -4,11 +4,11 @@ state = {
     manpower = 1282096
     state_category = town
     history = {
-        owner = SOV
+        owner = GOL
         buildings = {
             infrastructure = 3
         }
-        add_core_of = SOV
+        add_core_of = GOL
         victory_points = { 6398 1 }
     }
     provinces = { 356 3199 3291 3318 3346 6230 6317 6341 6369 6398 9339 9394 }

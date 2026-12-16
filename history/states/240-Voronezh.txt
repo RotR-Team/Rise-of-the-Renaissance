@@ -5,11 +5,11 @@ state = {
     state_category = town
     history = {
         victory_points = { 9449 1 }
-        owner = SOV
+        owner = LIT
         buildings = {
             infrastructure = 3
         }
-        add_core_of = SOV
+        add_core_of = LIT
     }
     provinces = { 473 534 3492 6432 6481 6517 6577 9424 9449 9489 9518 11439 11500 }
     local_supplies = 0.0

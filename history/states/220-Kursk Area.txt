@@ -4,13 +4,13 @@ state = {
     manpower = 1680086
     state_category = city
     history = {
-        owner = SOV
+        owner = LIT
         victory_points = { 3580 5 }
         buildings = {
             infrastructure = 3
             air_base = 1
         }
-        add_core_of = SOV
+        add_core_of = LIT
     }
     provinces = { 457 558 3554 3580 6304 6543 6603 9260 9579 11244 }
     local_supplies = 0.0
