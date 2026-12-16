@@ -1450,3 +1450,8 @@ GOL = {
 	color = rgb { 209 205 28 }
 	color_ui = rgb { 209 205 28 }
 }
+
+VNC = {
+	color = rgb { 182 59 206 }
+	color_ui = rgb { 182 59 206 }
+}

@@ -12,7 +12,6 @@ state = {
     history = {
         owner = OTO
         victory_points = { 3973 3 }
-        victory_points = { 7127 3 }
         buildings = {
             infrastructure = 2
             industrial_complex = 3

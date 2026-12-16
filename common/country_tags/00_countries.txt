@@ -506,6 +506,7 @@ PAP = "countries/West Europe/Papal States.txt"
 DEN = "countries/West Europe/Denmark.txt"
 ENG = "countries/West Europe/United Kingdom.txt"
 GOL = "countries/West Europe/Golden Horde.txt"
+VNC = "countries/West Europe/Venice.txt"
 #---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---#
 #
 #
