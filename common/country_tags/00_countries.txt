@@ -507,6 +507,8 @@ DEN = "countries/West Europe/Denmark.txt"
 ENG = "countries/West Europe/United Kingdom.txt"
 GOL = "countries/West Europe/Golden Horde.txt"
 VNC = "countries/West Europe/Venice.txt"
+TIR = "countries/West Europe/Tirol.txt"
+SLZ = "countries/West Europe/Salzburg.txt"
 #---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---|WEST EUROPE|---#
 #
 #

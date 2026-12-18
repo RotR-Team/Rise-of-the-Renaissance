@@ -8,12 +8,12 @@ state = {
 	}
 	history = {
 		victory_points = { 11598 1 }
-		owner = AUS
+		owner = TIR
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
 		}
-		add_core_of = AUS
+		add_core_of = TIR
 	}
 	provinces = { 656 6675 9630 11598 11615 }
 	local_supplies = 0.0

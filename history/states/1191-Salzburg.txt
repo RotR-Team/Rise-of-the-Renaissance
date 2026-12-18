@@ -1,0 +1,16 @@
+state={
+	id=1191
+	name="STATE_1191"
+        state_category = city
+		history = {
+			owner = SLZ
+			victory_points = { 688 10 }
+		}
+		
+	provinces={
+		688 707 3675 3688 11634
+	}
+	manpower=100000
+	buildings_max_level_factor=1
+	local_supplies=0
+}

@@ -1455,3 +1455,13 @@ VNC = {
 	color = rgb { 182 59 206 }
 	color_ui = rgb { 182 59 206 }
 }
+
+TIR = {
+	color = rgb { 124 58 60 }
+	color_ui = rgb { 124 58 60 }
+}
+
+SLZ = {
+	color = rgb { 124 101 14 }
+	color_ui = rgb { 124 101 14 }
+}
