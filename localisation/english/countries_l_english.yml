@@ -5912,8 +5912,8 @@
  MEG_DEF: "Egyptian"
 
  MNG: "Ming Empire"
- MNG_ADJ: "Ming Empire"
- MNG_DEF: "Ming"
+ MNG_ADJ: "Ming"
+ MNG_DEF: "The Ming Dynasty"
 
  OTO: "Ottoman Empire"
  OTO_ADJ: "Ottoman Empire"
@@ -5923,13 +5923,13 @@
 
  SCO: "Scotland"
  SCO_ADJ: "Scotland"
- SCO_DEF: "Scotland"
+ SCO_DEF: "The Kingdom Of Scotland"
  SCO_neutrality_party: "House Of Stuart"
  SCO_neutrality_party_long: "House Of Stuart"
 
  TTO: "Teutonic Order"
- TTO_ADJ: "The Teutonic Order"
- TTO_DEF: "Prussian"
+ TTO_ADJ: "Prussian"
+ TTO_DEF: "The Teutonic Order"
 
  AGC: "Armagnac"
  AGC_DEF: "Duchy of Armagnac"
