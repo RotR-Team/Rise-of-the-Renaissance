@@ -8,13 +8,7 @@ state = {
         tungsten = 4
     }
     history = {
-        owner = ENG
-        add_core_of = ZAM
-        add_core_of = BAR
-        victory_points = { 697 1 }
-        buildings = {
-            infrastructure = 1
-        }
+        owner = AAA
     }
     provinces = { 697 7872 10538 12677 }
     buildings_max_level_factor = 1.000

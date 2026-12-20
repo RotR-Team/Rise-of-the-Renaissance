@@ -7,12 +7,6 @@ state = {
     state_category = pastoral
     local_supplies = 0.000
     history = {
-        owner = ENG
-        add_core_of = YEM
-        add_core_of = FSA
-        buildings = {
-            infrastructure = 1
-            air_base = 1
-        }
+        owner = AAA
     }
 }
