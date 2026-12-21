@@ -1,0 +1,11 @@
+state = {
+    id = 1196
+    name = STATE_1196
+    manpower = 486233
+    state_category = rural
+    history = {
+        owner = AAA
+    }
+    provinces = { 13603 8122 8065 13602 }
+    local_supplies = 0.0
+}

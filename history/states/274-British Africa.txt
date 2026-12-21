@@ -9,9 +9,13 @@ state = {
         chromium = 4
     }
     history = {
-        owner = AAA
+        owner = BON
+	add_core_of = BON
+	buildings = {
+		infrastructure = 2
+	}
     }
-    provinces = { 8039 8096 10862 12742 12785 12787 13136 }
+    provinces = { 8039  10862 12742 12785 12787 13136 }
     buildings_max_level_factor = 1.000
     local_supplies = 0.0
 }

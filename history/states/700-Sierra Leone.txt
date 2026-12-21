@@ -9,6 +9,6 @@ state = {
     history = {
         owner = AAA
     }
-    provinces = { 2038 2094 }
+    provinces = { 2038 2094 1909 }
     local_supplies = 0.0
 }

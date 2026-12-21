@@ -4,12 +4,12 @@ state = {
     manpower = 291201
     state_category = rural
     history = {
-        owner = SNF
-	add_core_of = SNF
+        owner = MLI
+	add_core_of = MLI
 	buildings = {
 		infrastructure = 2
 	}
     }
-    provinces = { 13577 13579 13580   }
+    provinces = { 13577 13579 13580  13581 13586 }
     local_supplies = 0.0
 }

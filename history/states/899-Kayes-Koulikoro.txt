@@ -4,7 +4,8 @@ state = {
     manpower = 1163674
     state_category = pastoral
     history = {
-        owner = AAA
+        owner = MLI
+	add_core_of = MLI
     }
     provinces = {  10812   12751 12838 }
     buildings_max_level_factor = 1.000

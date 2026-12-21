@@ -1,0 +1,15 @@
+state = {
+    id = 1198
+    name = STATE_1198
+    manpower = 126233
+    state_category = rural
+    history = {
+        owner = MLI
+	add_core_of = MLI
+	buildings = {
+		infrastructure = 2
+	}
+    }
+    provinces = { 13613 13612 13608 2044 13607 }
+    local_supplies = 0.0
+}

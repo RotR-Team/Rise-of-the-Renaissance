@@ -476,6 +476,10 @@ SNF = "countries/West Africa/Senoufo.txt"
 RIF = "countries/West Africa/Rif.txt"
 MOR = "countries/West Africa/Morocco.txt"
 TUN = "countries/West Africa/Tunisia.txt"
+BON = "countries/West Africa/Bonoman.txt"
+SON = "countries/West Africa/Songhai.txt"
+BNU = "countries/West Africa/Bornu.txt"
+AHA = "countries/West Africa/Kel Ahaggar.txt"
 #---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---|WEST AFRICA|---#
 #
 #

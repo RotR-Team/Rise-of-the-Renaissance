@@ -7,7 +7,7 @@ state = {
             infrastructure = 3
         }
         add_core_of = FRA
-	add_claim_of = FOI
+	add_claim_by = FOI
     }
     provinces = {  11697 }
     manpower = 280723

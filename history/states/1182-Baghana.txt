@@ -4,8 +4,8 @@ state = {
     manpower = 278935
     state_category = rural
     history = {
-        owner = AOU
-	add_core_of = AOU
+        owner = MLI
+	add_core_of = MLI
 	buildings = {
 		infrastructure = 2
 	}

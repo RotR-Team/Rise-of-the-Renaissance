@@ -2,7 +2,7 @@ state = {
     id = 1173
     name = STATE_1173
     manpower = 91201
-    state_category = rural
+    state_category = wasteland
     history = {
         owner = AAA
     }

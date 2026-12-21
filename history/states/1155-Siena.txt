@@ -12,7 +12,7 @@ state = {
 	provinces = {
 		910 6875 9750 11833 
 	}
-	manpower=0
+	manpower=1324240
 	buildings_max_level_factor=1
 	local_supplies=0
 }

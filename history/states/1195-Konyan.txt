@@ -1,0 +1,15 @@
+state = {
+    id = 1195
+    name = STATE_1195
+    manpower = 486233
+    state_category = rural
+    history = {
+        owner = SNF
+	add_core_of = SNF
+	buildings = {
+		infrastructure = 2
+	}
+    }
+    provinces = { 13585 5070 13605 13604 }
+    local_supplies = 0.0
+}
