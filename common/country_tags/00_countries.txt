@@ -464,6 +464,8 @@ MEG = "countries/Middle East/Mamluk Egypt.txt"
 OTO = "countries/Middle East/Ottoman Empire.txt"
 TIM = "countries/Middle East/Timurid Empire.txt"
 KUR = "countries/Middle East/Kurdistan.txt"
+AZR = "countries/Middle East/Sirvan.txt"
+
 #---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---|MIDDLE EAST|---#
 #
 #

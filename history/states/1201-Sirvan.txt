@@ -1,0 +1,15 @@
+state={
+	id=1201
+	name="STATE_1201"
+	state_category = town
+	history = {
+		owner = AZR
+		victory_points = { 7661 10 }
+	}
+	provinces={
+		1536 4458 4477 4545 4614 7495 7661 
+	}
+	manpower=0
+	buildings_max_level_factor=1
+	local_supplies=0
+}

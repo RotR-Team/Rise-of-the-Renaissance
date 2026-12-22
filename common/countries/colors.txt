@@ -1465,3 +1465,8 @@ SLZ = {
 	color = rgb { 124 101 14 }
 	color_ui = rgb { 124 101 14 }
 }
+
+AZR = {
+	color = rgb { 0 185 228 }
+	color_ui = rgb { 0 185 228 }
+}
