@@ -1,0 +1,15 @@
+characters = {
+	POR_afonso_v = {
+    name = POR_afonso_v
+	portraits = {
+		civilian = {
+			large = GFX_rotr_portrait_POR_afonso_v
+		}
+	}
+	country_leader = {
+		ideology = despotism
+		expire = 1481.8.28
+	}
+	}
+
+}
