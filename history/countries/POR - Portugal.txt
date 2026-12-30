@@ -1,5 +1,5 @@
 capital = 112
-
+recruit_character = POR_afonso_v
 set_politics = {
     ruling_party = neutrality
     elections_allowed = no

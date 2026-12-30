@@ -1,5 +1,9 @@
 spriteTypes = {
 	spriteType = {
+		name = GFX_rotr_portrait_POR_afonso_v
+		texturefile = "gfx/leaders/POR/POR_afonso_v.dds"
+	}
+	spriteType = {
 		name = GFX_rotr_portrait_OIR_esen_taishi
 		texturefile = "gfx/leaders/OIR/OIR_esen_taishi.dds"
 	}
