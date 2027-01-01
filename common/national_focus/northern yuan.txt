@@ -65,12 +65,11 @@ focus_tree = {
 	focus = {
 		id = ask_the_ming_for_help
 		icon = GFX_ask_the_ming_for_help
-		relative_position_id = obtain_eastern_mongol_cheftains_backing
+		relative_position_id = sway_alag_chingsang
 		prerequisite = { focus = seek_the_support_of_the_three_guards }
-		prerequisite = { focus = obtain_eastern_mongol_cheftains_backing }
 		prerequisite = { focus = sway_alag_chingsang }
 		cost = 10
-		x = 0
+		x = -2
 		y = 2
 	}
 	focus = {
@@ -95,15 +94,6 @@ focus_tree = {
 		prerequisite = { focus = loyalty_to_the_great_khan }
 		cost = 5
 		x = -2
-		y = 2
-	}
-	focus = {
-		id = obtain_eastern_mongol_cheftains_backing
-		icon = GFX_obtain_eastern_mongol_cheftains_backing
-		relative_position_id = loyalty_to_the_great_khan
-		prerequisite = { focus = loyalty_to_the_great_khan }
-		cost = 5
-		x = 0
 		y = 2
 	}
 	focus = {
